@@ -18,11 +18,11 @@ Frontend: https://team-task-manager-tau-five.vercel.app
 Backend: https://team-task-manager-zic4.onrender.com
 ⚙️ Run Locally
 Backend
-cd backend
+## cd backend
 npm install
 npm start
 Frontend
-cd frontend
+## cd frontend
 npm install
 npm run dev
 🔐 Environment Variables
@@ -32,9 +32,8 @@ Backend (.env)
 MONGO_URI=your_mongodb_url
 JWT_SECRET=your_secret
 
-Frontend (.env)
-
 VITE_API_URL=your_backend_url
+
 📌 Author
 
 Shivam Thakur
