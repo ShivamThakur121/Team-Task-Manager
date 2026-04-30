@@ -17,16 +17,18 @@ Deployment: Vercel (Frontend) + Render (Backend)
 Frontend: https://team-task-manager-tau-five.vercel.app
 Backend: https://team-task-manager-zic4.onrender.com
 ⚙️ Run Locally
+
 Backend
 ## cd backend
 npm install
 npm start
+
 Frontend
 ## cd frontend
 npm install
 npm run dev
-🔐 Environment Variables
 
+🔐 Environment Variables
 Backend (.env)
 
 MONGO_URI=your_mongodb_url
